@@ -1,0 +1,5 @@
+const name = 'Germán';
+
+
+
+export {};
